@@ -4,14 +4,22 @@ Simple unit conversion functions.
 
 ## Functions
 
-- kmToMiles, milesToKm
-- celsiusToFahrenheit, fahrenheitToCelsius
-- kgToLb, lbToKg
+- Length: kmToMiles, milesToKm
+- Temperature: celsiusToFahrenheit, fahrenheitToCelsius, celsiusToKelvin, kelvinToCelsius
+- Weight: kgToLb, lbToKg
+- Volume: litersToGallons, gallonsToLiters
+- Speed: kmhToMph, mphToKmh
+- Data size: mbToGb, gbToMb
 
 ## Usage
 
-    const { kmToMiles } = require("./src");
-    console.log(kmToMiles(10)); // 6.21
+    const { convert } = require("./src/convert");
+    console.log(convert("kmToMiles", 10)); // 6.21
+
+## CLI
+
+    node bin/cli.js kmToMiles 10
+    node bin/cli.js --list
 
 ## Test
 
