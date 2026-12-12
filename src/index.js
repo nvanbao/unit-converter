@@ -6,4 +6,8 @@ module.exports = {
   ...require("./speed"),
   ...require("./data"),
   ...require("./kelvin"),
+  ...require("./area"),
+  ...require("./time"),
+  ...require("./energy"),
+  ...require("./pressure"),
 };
