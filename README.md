@@ -10,6 +10,10 @@ Simple unit conversion functions.
 - Volume: litersToGallons, gallonsToLiters
 - Speed: kmhToMph, mphToKmh
 - Data size: mbToGb, gbToMb
+- Area: sqmToHectare, hectareToSqm, sqmToAcre, acreToSqm
+- Time: hoursToMinutes, minutesToHours, minutesToSeconds, secondsToMinutes
+- Energy: kcalToKj, kjToKcal
+- Pressure: barToPsi, psiToBar
 
 ## Usage
 
@@ -24,3 +28,9 @@ Simple unit conversion functions.
 ## Test
 
     npm test
+
+Tests also run automatically on every push through GitHub Actions.
+
+## License
+
+MIT
